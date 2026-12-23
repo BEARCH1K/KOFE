@@ -48,6 +48,9 @@ footer{background:var(--i);color:#fff;padding:2rem 5vw}
 .mix b{position:absolute;left:44%;top:45%;width:5%;height:50%;border-radius:40% 40% 9px 9px;background:linear-gradient(90deg,#777,#fff,#888);transform-origin:50% 0;box-shadow:4px 6px 8px #0005;rotate:-55deg;animation:stir 1.5s linear infinite}
 @keyframes stir{0%,100%{translate:-14px 0}25%{translate:0 -10px}50%{translate:14px 0}75%{translate:0 10px}}
 .art{width:280px;aspect-ratio:1;margin:0 auto 1rem;border-radius:50%;overflow:hidden;border:8px solid #fff}.art img{height:100%;object-fit:cover;object-position:45% 50%;transform-origin:45% 60%;animation:art 10s ease-in-out infinite alternate}@keyframes art{from{transform:scale(1.5)}to{transform:scale(2) rotate(6deg)}}
+.g:has(.card){grid-template-columns:repeat(auto-fill,minmax(250px,330px));justify-content:center}
+.card .ph{height:auto;aspect-ratio:1}.card .zoom img,.card .sway img,.card .pan img{transform:none;animation:soft 8s ease-in-out infinite alternate}
+.card .pan img{object-position:50% 80%}@keyframes soft{to{transform:scale(1.04)}}
 </style></head><body>
 <header><a class="logo" href="#top"><span class="r">Облако</span><span class="e">Oblako</span></a>
 <a href="#const"><span class="r">Меню</span><span class="e">Menu</span></a>
